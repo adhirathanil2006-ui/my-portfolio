@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =========================================================================
+       SEO & Metadata (EDITABLE)
+       ========================================================================= -->
+  <title>Adhirath C. Anil | B.Tech IT Student &amp; Frontend Developer</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Adhirath C. Anil, a B.Tech Information Technology student at Viswajyothi College of Engineering and Technology, Kerala, India. Building digital experiences through technology and creativity."
+  />
+  <meta
+    name="keywords"
+    content="Adhirath C. Anil, Portfolio, B.Tech Information Technology, Frontend Developer, Web Development, Viswajyothi College of Engineering and Technology, Kerala"
+  />
+  <meta name="author" content="Adhirath C. Anil" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Adhirath C. Anil | Developer Portfolio" />
+  <meta
+    property="og:description"
+    content="Building Digital Experiences Through Technology and Creativity. B.Tech IT Student at Viswajyothi College of Engineering and Technology."
+  />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Typography: Inter & JetBrains Mono (with graceful system font fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Accessibility: Skip to main content -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Subtle Ambient Animated Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- =========================================================================
+       Navigation Bar
+       ========================================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Adhirath C. Anil Home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-text">Adhirath<span class="accent-dot">.</span></span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle Button -->
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light theme"
+          title="Toggle color theme"
+        >
+          <!-- Sun icon (shown in dark mode) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =======================================================================
+         Home / Hero Section
+         ======================================================================= -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech IT Student &bull; Kerala, India</span>
+          </div>
+
+          <h1 class="hero-name">
+            Hi, I&rsquo;m <span class="gradient-text">Adhirath C. Anil</span>
+          </h1>
+
+          <p class="hero-headline">
+            Building Digital Experiences Through Technology and Creativity.
+          </p>
+
+          <div class="hero-typing-wrapper" aria-live="polite">
+            <span class="typing-prefix">Role:</span>
+            <span class="typed-title" id="typed-title">IT Student</span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-intro">
+            I am an Information Technology student passionate about web development,
+            programming, software development, and emerging technologies. I enjoy
+            learning new technologies and transforming ideas into practical digital
+            solutions.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- EDITABLE: Profile photo -->
+        <div class="hero-visual reveal" data-reveal-delay="120">
+          <div class="profile-card glass-card">
+            <div class="profile-image-wrap">
+              <img
+                src="assets/images/profile.jpg"
+                alt="Adhirath C. Anil"
+                class="profile-image"
+                width="400"
+                height="400"
+              />
+            </div>
+            <div class="profile-meta">
+              <span class="profile-meta-title">Viswajyothi College of Engineering &amp; Technology</span>
+              <span class="profile-meta-sub">B.Tech Information Technology</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         About Me Section
+         ======================================================================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Curious Mind, Practical Builder</h2>
+          <p class="section-subtitle">
+            Combining foundational computer science knowledge with clean frontend craft.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card reveal">
+            <h3>Who I Am</h3>
+            <p>
+              I am <strong>Adhirath C. Anil</strong>, a B.Tech Information Technology
+              student at <strong>Viswajyothi College of Engineering and Technology</strong>
+              in Kerala, India. My academic journey has fueled a strong interest in
+              programming, web development, and software engineering.
+            </p>
+            <p>
+              I enjoy breaking down complex problems into clean, maintainable solutions
+              and continuously exploring emerging technologies to sharpen my craft.
+            </p>
+
+            <div class="about-details-list">
+              <div class="detail-item">
+                <span class="detail-label">Degree</span>
+                <span class="detail-value">B.Tech in Information Technology</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Institution</span>
+                <span class="detail-value">Viswajyothi College of Engineering and Technology</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Location</span>
+                <span class="detail-value">Kerala, India</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- EDITABLE: Personal Professional Highlights -->
+          <div class="highlights-grid">
+            <article class="highlight-card glass-card reveal" data-reveal-delay="60">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3>Web Development</h3>
+              <p>
+                Focused on crafting responsive, accessible, and clean user interfaces
+                with semantic HTML, modern CSS, and vanilla JavaScript.
+              </p>
+            </article>
+
+            <article class="highlight-card glass-card reveal" data-reveal-delay="120">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                </svg>
+              </div>
+              <h3>Programming &amp; Logic</h3>
+              <p>
+                Building strong problem-solving fundamentals across C, C++, Python, and
+                Java alongside relational database concepts with MySQL.
+              </p>
+            </article>
+
+            <article class="highlight-card glass-card reveal" data-reveal-delay="180">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+              </div>
+              <h3>Continuous Learning</h3>
+              <p>
+                Actively exploring emerging fields such as data science, machine learning,
+                and modern software workflows through coursework and internships.
+              </p>
+            </article>
+
+            <article class="highlight-card glass-card reveal" data-reveal-delay="240">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="16" x2="12" y2="12"></line>
+                  <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                </svg>
+              </div>
+              <h3>Attention to Detail</h3>
+              <p>
+                Committed to writing readable, modular code and designing interfaces that
+                prioritize usability, clarity, and performance.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         Skills Section (EDITABLE - No invented percentages)
+         ======================================================================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Skills</span>
+          <h2 class="section-title">Languages, Web &amp; Tools</h2>
+          <p class="section-subtitle">
+            Core technologies and tools I work with and continue to build upon.
+          </p>
+        </div>
+
+        <div class="skills-groups">
+          <!-- Group 1: Programming -->
+          <div class="skill-group glass-card reveal">
+            <div class="skill-group-header">
+              <span class="skill-group-badge">01</span>
+              <h3>Programming</h3>
+            </div>
+            <!-- EDITABLE: Add or remove skill items below -->
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-tag-icon" aria-hidden="true">C</span>
+                <span class="skill-name">C</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-tag-icon" aria-hidden="true">C++</span>
+                <span class="skill-name">C++</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-tag-icon" aria-hidden="true">Py</span>
+                <span class="skill-name">Python</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-tag-icon" aria-hidden="true">Jv</span>
+                <span class="skill-name">Java</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Group 2: Web Development -->
+          <div class="skill-group glass-card reveal" data-reveal-delay="90">
+            <div class="skill-group-header">
+              <span class="skill-group-badge">02</span>
+              <h3>Web Development</h3>
+            </div>
+            <!-- EDITABLE: Add or remove skill items below -->
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-tag-icon" aria-hidden="true">&lt;/&gt;</span>
+                <span class="skill-name">HTML5</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-tag-icon" aria-hidden="true">#</span>
+                <span class="skill-name">CSS3</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-tag-icon" aria-hidden="true">JS</span>
+                <span class="skill-name">JavaScript</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Group 3: Tools and Technologies -->
+          <div class="skill-group glass-card reveal" data-reveal-delay="180">
+            <div class="skill-group-header">
+              <span class="skill-group-badge">03</span>
+              <h3>Tools &amp; Technologies</h3>
+            </div>
+            <!-- EDITABLE: Add or remove skill items below -->
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-tag-icon" aria-hidden="true">Git</span>
+                <span class="skill-name">Git</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-tag-icon" aria-hidden="true">GH</span>
+                <span class="skill-name">GitHub</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-tag-icon" aria-hidden="true">VS</span>
+                <span class="skill-name">VS Code</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-tag-icon" aria-hidden="true">SQL</span>
+                <span class="skill-name">MySQL</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         Projects Section (EDITABLE PLACEHOLDERS)
+         ======================================================================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Projects</span>
+          <h2 class="section-title">Featured Work</h2>
+          <p class="section-subtitle">
+            Editable sample project placeholders below &mdash; replace these cards with your actual projects, descriptions, thumbnails, and links.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- EDITABLE PROJECT 1 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-thumb-wrap">
+              <img
+                src="assets/images/project-placeholder-1.svg"
+                alt="Sample Project 1 thumbnail placeholder"
+                class="project-thumb"
+                loading="lazy"
+                width="640"
+                height="360"
+              />
+              <span class="placeholder-badge">Sample Placeholder</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Project Title One</h3>
+              <p class="project-desc">
+                Replace this placeholder with a concise summary of your first project,
+                the problem it solves, and your role in building it.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  href="https://github.com/your-username/project-one"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-secondary"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a
+                  href="#projects"
+                  class="btn btn-sm btn-primary"
+                  aria-label="Live Demo placeholder for Project One"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- EDITABLE PROJECT 2 -->
+          <article class="project-card glass-card reveal" data-reveal-delay="90">
+            <div class="project-thumb-wrap">
+              <img
+                src="assets/images/project-placeholder-2.svg"
+                alt="Sample Project 2 thumbnail placeholder"
+                class="project-thumb"
+                loading="lazy"
+                width="640"
+                height="360"
+              />
+              <span class="placeholder-badge">Sample Placeholder</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Project Title Two</h3>
+              <p class="project-desc">
+                Replace this placeholder with details about your second project, such as
+                a programming utility, academic mini-project, or web application.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>Python</li>
+                <li>MySQL</li>
+                <li>Git</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  href="https://github.com/your-username/project-two"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-secondary"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a
+                  href="#projects"
+                  class="btn btn-sm btn-primary"
+                  aria-label="Live Demo placeholder for Project Two"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- EDITABLE PROJECT 3 -->
+          <article class="project-card glass-card reveal" data-reveal-delay="180">
+            <div class="project-thumb-wrap">
+              <img
+                src="assets/images/project-placeholder-3.svg"
+                alt="Sample Project 3 thumbnail placeholder"
+                class="project-thumb"
+                loading="lazy"
+                width="640"
+                height="360"
+              />
+              <span class="placeholder-badge">Sample Placeholder</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Project Title Three</h3>
+              <p class="project-desc">
+                Replace this placeholder with your third project &mdash; for example, a
+                data science notebook, Java application, or interactive frontend experiment.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>Java</li>
+                <li>C++</li>
+                <li>CSS3</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  href="https://github.com/your-username/project-three"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-secondary"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a
+                  href="#projects"
+                  class="btn btn-sm btn-primary"
+                  aria-label="Live Demo placeholder for Project Three"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         Education Section
+         ======================================================================= -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Education</span>
+          <h2 class="section-title">Academic Timeline</h2>
+          <p class="section-subtitle">
+            My academic foundation in Information Technology and engineering.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Current Degree -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-top">
+                <!-- EDITABLE: Update graduation year range -->
+                <span class="timeline-date">Present (Edit Years)</span>
+                <span class="timeline-badge">Undergraduate</span>
+              </div>
+              <h3>B.Tech in Information Technology</h3>
+              <p class="timeline-org">
+                Viswajyothi College of Engineering and Technology &bull; Kerala, India
+              </p>
+              <p class="timeline-desc">
+                Pursuing Bachelor of Technology in Information Technology with a focus
+                on software development, data structures, web technologies, and database
+                management systems.
+              </p>
+            </div>
+          </article>
+
+          <!-- EDITABLE: Higher Secondary Placeholder -->
+          <article class="timeline-item reveal" data-reveal-delay="90">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-top">
+                <span class="timeline-date">Year &ndash; Year (Editable)</span>
+                <span class="timeline-badge">Placeholder</span>
+              </div>
+              <h3>Higher Secondary Education (Class XII)</h3>
+              <p class="timeline-org">Your School Name &bull; Kerala, India</p>
+              <p class="timeline-desc">
+                Replace this placeholder with your Higher Secondary stream (e.g., Computer
+                Science / Science), school name, and completion year.
+              </p>
+            </div>
+          </article>
+
+          <!-- EDITABLE: High School Placeholder -->
+          <article class="timeline-item reveal" data-reveal-delay="180">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-top">
+                <span class="timeline-date">Year (Editable)</span>
+                <span class="timeline-badge">Placeholder</span>
+              </div>
+              <h3>Secondary Education (Class X)</h3>
+              <p class="timeline-org">Your School Name &bull; Kerala, India</p>
+              <p class="timeline-desc">
+                Replace this placeholder with your secondary school details and board.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         Certifications Section
+         ======================================================================= -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Certifications</span>
+          <h2 class="section-title">Internships &amp; Credentials</h2>
+          <p class="section-subtitle">
+            Verified learning milestones and editable certification slots.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <!-- Confirmed Certification / Internship -->
+          <article class="cert-card glass-card reveal">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="7"></circle>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+              </svg>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">Nest Digital</span>
+              <h3>Data Science and Machine Learning Internship</h3>
+              <p>
+                Completed an internship focused on foundational data science workflows,
+                data preprocessing, and machine learning concepts.
+              </p>
+              <!-- EDITABLE: Add certificate URL or date -->
+              <span class="cert-meta">Internship Certificate &bull; Editable Date</span>
+            </div>
+          </article>
+
+          <!-- EDITABLE PLACEHOLDER 2 -->
+          <article class="cert-card glass-card reveal" data-reveal-delay="90">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="18" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">Issuing Organization (Placeholder)</span>
+              <h3>Certification Title Placeholder</h3>
+              <p>
+                Replace this placeholder with another completed course, workshop, or
+                technical certification (e.g., Web Development, Python, or SQL).
+              </p>
+              <span class="cert-meta">Editable Placeholder &bull; Add Credential Link</span>
+            </div>
+          </article>
+
+          <!-- EDITABLE PLACEHOLDER 3 -->
+          <article class="cert-card glass-card reveal" data-reveal-delay="180">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">Issuing Organization (Placeholder)</span>
+              <h3>Certification Title Placeholder</h3>
+              <p>
+                Replace this placeholder with an additional certification, hackathon
+                participation, or technical achievement.
+              </p>
+              <span class="cert-meta">Editable Placeholder &bull; Add Credential Link</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         Contact Section
+         ======================================================================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title">Let&rsquo;s Connect</h2>
+          <p class="section-subtitle">
+            Open to internship opportunities, collaborations, and technology discussions.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Contact Info (EDITABLE) -->
+          <div class="contact-info glass-card reveal">
+            <h3>Reach Out Directly</h3>
+            <p class="contact-info-text">
+              Feel free to connect via email or social profiles. Update the placeholder
+              links below with your real email address, LinkedIn, and GitHub URLs.
+            </p>
+
+            <div class="contact-links-list">
+              <!-- EDITABLE: Replace with your real email -->
+              <div class="contact-link-row">
+                <a href="mailto:adhirath.anil@example.com" class="contact-link" id="email-link">
+                  <span class="contact-link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </span>
+                  <span>
+                    <span class="contact-link-label">Email</span>
+                    <span class="contact-link-value" id="display-email">adhirath.anil@example.com</span>
+                  </span>
+                </a>
+                <button type="button" class="copy-btn" id="copy-email-btn" aria-label="Copy email address">
+                  Copy
+                </button>
+              </div>
+
+              <!-- EDITABLE: Replace with your real LinkedIn URL -->
+              <a
+                href="https://www.linkedin.com/in/your-linkedin-profile"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-link"
+              >
+                <span class="contact-link-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </span>
+                <span>
+                  <span class="contact-link-label">LinkedIn</span>
+                  <span class="contact-link-value">linkedin.com/in/your-linkedin-profile</span>
+                </span>
+              </a>
+
+              <!-- EDITABLE: Replace with your real GitHub URL -->
+              <a
+                href="https://github.com/your-github-username"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-link"
+              >
+                <span class="contact-link-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                </span>
+                <span>
+                  <span class="contact-link-label">GitHub</span>
+                  <span class="contact-link-value">github.com/your-github-username</span>
+                </span>
+              </a>
+
+              <div class="contact-link static-link">
+                <span class="contact-link-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <span>
+                  <span class="contact-link-label">Location</span>
+                  <span class="contact-link-value">Kerala, India</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form (Static mailto: workflow) -->
+          <form class="contact-form glass-card reveal" id="contact-form" novalidate>
+            <h3>Send a Message</h3>
+            <p class="form-note">
+              This is a static website &mdash; submitting opens your default email client
+              with your message pre-filled. (See README.md to connect a form service later.)
+            </p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Your Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="Enter your name"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Your Email</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                placeholder="Internship / Collaboration / Inquiry"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Compose Email</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       Footer
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Adhirath C. Anil. Built with HTML5, CSS3 &amp; Vanilla JavaScript.
+      </p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
