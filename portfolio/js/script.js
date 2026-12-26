@@ -254,7 +254,7 @@
 
       const recipient = displayEmailEl
         ? displayEmailEl.textContent.trim()
-        : "adhirath.anil@example.com";
+        : "adhirathanil2006@gmail.com";
 
       const formattedBody = [
         `Name: ${name}`,
